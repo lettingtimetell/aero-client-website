@@ -23,7 +23,7 @@
     <div class="page-head">
       <span class="eyebrow">Legal</span>
       <h1>Privacy policy</h1>
-      <p class="meta">Effective date: 5 December 2026.</p>
+      <p class="meta">Effective date: 10 December 2026.</p>
     </div>
 
     <nav class="toc glass" aria-labelledby="toc-title">
@@ -80,6 +80,11 @@
               <td>A cache in Aero Client's folders. Safe to delete at any time.</td>
             </tr>
             <tr>
+              <td>Compiled graphics shaders, when Aero Client runs on DirectX 12</td>
+              <td>So that later starts don't compile them again</td>
+              <td>A cache in the game folder (<code>cache\dx12-shaders</code>), kept under 64 MiB. It holds nothing about you. Safe to delete at any time.</td>
+            </tr>
+            <tr>
               <td>Replays and clips, if you turn the Replay mod on: what happened in your games, including the world, your Minecraft name, UUID, skin and cape, what you did (your movement, game keys, clicks and inventory), your frame rate, other players' names, skins and movements, and chat. If you also turn them on: your microphone and your PC's other audio.</td>
               <td>So you can watch your games and export videos</td>
               <td>Your PC only. Exported videos go to your Videos folder, under Aero Client. Delete recordings in the replay browser or as files.</td>
@@ -110,7 +115,7 @@
         <li><strong>Xbox Live</strong> (<code>user.auth.xboxlive.com</code>, <code>xsts.auth.xboxlive.com</code>): your Microsoft and Xbox Live tokens, to confirm your account.</li>
         <li><strong>Minecraft's services and Mojang</strong> (<code>api.minecraftservices.com</code>, <code>sessionserver.mojang.com</code>): your tokens, your UUID, and a one-time hash for each online-mode server you join, to check that you own the game, to read your profile, and to confirm your joins to servers.</li>
         <li><strong>Mojang's skin server</strong> (<code>textures.minecraft.net</code>): requests for skin and cape images. No account data.</li>
-        <li><strong>GitHub</strong> (<code>api.github.com</code>), only in the versions you download from us (the installer and the portable zip): when the title screen opens, at most once every six hours, a request for the latest release, so Aero Client can tell you when an update is out. It names Aero Client and its version, nothing about you. If you choose Update, the new version comes from GitHub's file servers. You can turn the check off in Mods › Chat &amp; Menus › Aero Title Screen › Check for updates.</li>
+        <li id="github"><strong>GitHub</strong> (<code>api.github.com</code>), only in the versions you download from us (the installer and the portable zip): a request for the latest release, so Aero Client can tell you when an update is out. It is sent each time Aero Client starts (when the title screen first opens), again when the title screen opens once six hours have passed since the last request, and whenever you click Check now. It names Aero Client and its version, nothing about you. If GitHub turns a request away (as it does when too many requests come from one connection), Aero Client sends none for six hours, not even for Check now. If you choose Update, the new version comes from GitHub's file servers. You can turn the automatic requests off in Mods › Chat &amp; Menus › Aero Title Screen › Check automatically; then a request is sent only when you click Check now (the "Check for updates" row in the same place). If you turn the switch back on, a request is sent the next time the title screen shows, unless one was sent less than six hours earlier in the same session.</li>
         <li><strong>The servers you join:</strong> what any client of the version you play (1.8.9 or 1.7.10) sends, such as your name, UUID, movement, actions and chat. Each server's own policy applies.</li>
         <li id="brand"><strong>Aero Client's name, to the servers you join:</strong> each time you join a server, Aero Client sends it the word <code>Aero</code> in the message where the original client sends <code>vanilla</code> (Minecraft's own <code>MC|Brand</code> message), so the server can tell which client you use. That word is all it contains: no version, no settings, nothing about you.</li>
         <li id="hypixel"><strong>Hypixel, only while Build Height or Bed Wars Resources is on</strong> (Mods › HUD › Bed Wars; both are off until you switch them on): when you join a server whose address is <code>hypixel.net</code> or ends in <code>.hypixel.net</code> and Hypixel greets the client, Aero Client sends it one message over your connection to it (<code>hypixel:register</code>, from Hypixel's own Mod API), asking to be told which game and map you're in, so these mods know a map's build height and when you're in a Bed Wars game. It contains nothing about you, and no other server or service gets it. Bed Wars Resources asks only while it is set to show in Bed Wars games (its default); in 1.7.10 mode and in replays nothing is sent.</li>
